@@ -1,0 +1,37 @@
+Project setup
+==========
+1.jdk 8 or 11
+2.maven 3.8.6 or higher version
+3.drive(.jar and licens)
+4.node js
+
+IDE
+===
+eclipse
+visual studio code
+IntelliJ
+
+
+process
+========
+groovy error==>C:\Users\HARIKRISHNA\.m2\repository\org\apache\maven\archetype\archetype-common\3.2.1  -->2.4.16(default)==>2.4.8
+1)we should create folder (AlternatePractice code) -->copy the path-->open command prompt runas administrator  -->cd paste the path 
+past demo code
+mvn -B org.apache.maven.plugins:maven-archetype-plugin:3.2.1:generate -D archetypeGroupId=com.adobe.aem -D archetypeArtifactId=aem-project-archetype -D archetypeVersion=26 -D appTitle="Demo" -D appId="Demo" -D groupId="com.adobe.aem.demo" -D artifactId="aem-guides-demo" -D package="com.adobe.aem.guides.demo" -D version="0.0.1-SNAPSHOT" -D aemVersion="6.5.0"
+
+ui frontend error==>jsonfile==>line 48(3.3.333(default))==>4.3.2
+
+mvn clean install -PautoInstallSinglePackage
+
+frontend Modules
+================
+1.apps
+2.content
+3.config
+4.ui frontend
+5.all
+
+backend modules
+=============
+1.core
+
